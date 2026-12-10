@@ -126,8 +126,9 @@ footer b{color:var(--or2)}
 .nl-empty p{font-size:16px;font-weight:600;color:#e6f0ff;line-height:1.5}
 .nl-empty .soon{display:inline-block;margin-top:14px;font-size:14px;font-weight:900;color:var(--or2);background:rgba(247,148,29,.14);border:1px solid rgba(247,148,29,.4);border-radius:99px;padding:4px 16px}
 
-/* --- א.נשים tab --- */
-.an-intro{text-align:center;margin:22px 4px 4px;color:#cfe3ff;font-size:14.5px}
+/* --- גיליונות קודמים (א.נשים) inside איגרת חודשית --- */
+.anprev{margin-top:30px}
+.an-intro{text-align:center;margin:-4px 4px 0;color:#cfe3ff;font-size:14.5px}
 .anm{margin-top:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .anm>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:12px 14px;cursor:pointer;min-height:58px}
 .anm>summary::-webkit-details-marker{display:none}
@@ -169,7 +170,6 @@ footer b{color:var(--or2)}
 <button type="button" role="tab" id="tab-team" aria-controls="panel-team" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16 11a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-8 0a3.5 3.5 0 1 0-3.5-3.5A3.5 3.5 0 0 0 8 11zm8 2c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4zm-8 .3C5.7 13.6 1 14.8 1 17v2h5v-2c0-1.4.7-2.6 2-3.7z"/></svg><span>הצוות</span></button>
 <button type="button" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm6 4.5v7l6-3.5z"/></svg><span>כלים ניהוליים</span></button>
 <button type="button" role="tab" id="tab-newsletter" aria-controls="panel-newsletter" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5zM8 11v2h8v-2zm0 4v2h8v-2z"/></svg><span>איגרת חודשית</span></button>
-<button type="button" role="tab" id="tab-anashim" aria-controls="panel-anashim" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 12h14l-4.5-6-3.5 4.5-2.5-3L5 17zm10.5-7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span>א.נשים</span></button>
 <button type="button" role="tab" id="tab-links" aria-controls="panel-links" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10.6 13.4a1 1 0 0 1 0-1.4l1.4-1.4a1 1 0 1 1 1.4 1.4L12 13.4a1 1 0 0 1-1.4 0zM7.1 17a4 4 0 0 1 0-5.7l2.1-2.1a1 1 0 0 1 1.4 1.4l-2.1 2.1a2 2 0 1 0 2.8 2.8l.7-.7a1 1 0 0 1 1.4 1.4l-.7.7A4 4 0 0 1 7.1 17zm4.3-9.2a1 1 0 0 1 0-1.4l.7-.7a4 4 0 1 1 5.7 5.7l-2.1 2.1a1 1 0 0 1-1.4-1.4l2.1-2.1a2 2 0 1 0-2.8-2.8l-.7.7a1 1 0 0 1-1.5-.1z"/></svg><span>קישורים שימושיים</span></button>
 </div>
 
@@ -215,10 +215,9 @@ footer b{color:var(--or2)}
 <div class="nh"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5zM8 11v2h8v-2zm0 4v2h8v-2z"/></svg></span><div><h3>איגרת חודשית – <span style="white-space:nowrap">נובמבר 2026</span></h3><small>כל העשייה של החטיבה בנובמבר</small></div><span class="dur">1:58</span></div>
 <video controls playsinline webkit-playsinline preload="metadata" poster="newsletters/2026-11.jpg" aria-label="איגרת חודשית – נובמבר 2026"><source src="newsletters/2026-11.mp4" type="video/mp4">הדפדפן שלך לא תומך בניגון וידאו.</video>
 </article>
-</div>
-
-<div class="tabp" id="panel-anashim" role="tabpanel" aria-labelledby="tab-anashim" hidden>
-<p class="an-intro">א.נשים – חטיבת ייצור ואנרגיה · לחצו על חודש לצפייה, ולחצו על התמונה להגדלה</p>
+<section class="sec anprev" id="anashim" aria-labelledby="anprev-h">
+<h2 id="anprev-h">גיליונות קודמים</h2>
+<p class="an-intro">איגרת חודשית – «א.נשים» · לחצו על חודש לצפייה, ולחצו על התמונה להגדלה</p>
 <details class="anm" id="an-2026-10">
 <summary><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h2v2h6V2h2v2h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2V2zm12 8H5v10h14V10z"/></svg></span><div><h3>אוקטובר 2026</h3><small>א.נשים – חטיבת ייצור ואנרגיה</small></div><span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.4 9.4 12 14l4.6-4.6L18 10.8l-6 6-6-6z"/></svg></span></summary>
 <div class="anfig"><button type="button" class="anopen" data-src="anashim/2026-10.jpg" data-title="א.נשים – אוקטובר 2026" aria-label="א.נשים – אוקטובר 2026 – פתיחה במסך מלא"><img src="anashim/2026-10.jpg" alt="א.נשים – אוקטובר 2026" width="900" height="1600" loading="lazy" decoding="async"><span class="hint" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4a6 6 0 1 0 3.7 10.7l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm-1 1h2v2h2v2h-2v2H9v-2H7V9h2V7z"/></svg>להגדלה</span></button></div>
@@ -246,6 +245,7 @@ footer b{color:var(--or2)}
 <summary><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h2v2h6V2h2v2h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2V2zm12 8H5v10h14V10z"/></svg></span><div><h3>אפריל 2026</h3><small>א.נשים – חטיבת ייצור ואנרגיה</small></div><span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.4 9.4 12 14l4.6-4.6L18 10.8l-6 6-6-6z"/></svg></span></summary>
 <div class="anfig"><button type="button" class="anopen" data-src="anashim/2026-04.jpg" data-title="א.נשים – אפריל 2026" aria-label="א.נשים – אפריל 2026 – פתיחה במסך מלא"><img src="anashim/2026-04.jpg" alt="א.נשים – אפריל 2026" width="900" height="1600" loading="lazy" decoding="async"><span class="hint" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4a6 6 0 1 0 3.7 10.7l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm-1 1h2v2h2v2h-2v2H9v-2H7V9h2V7z"/></svg>להגדלה</span></button></div>
 </details>
+</section>
 </div>
 
 <div class="tabp" id="panel-links" role="tabpanel" aria-labelledby="tab-links" hidden>
@@ -266,8 +266,9 @@ footer b{color:var(--or2)}
 (function(){
 var tabs=[].slice.call(document.querySelectorAll('.tabs [role=tab]'));
 var vids=[].slice.call(document.querySelectorAll('video'));
-var HASH={'tab-team':'#team','tab-tools':'#tools','tab-newsletter':'#newsletter','tab-anashim':'#anashim','tab-links':'#links'};
-var BYHASH={'#tools':'tab-tools','#newsletter':'tab-newsletter','#anashim':'tab-anashim','#links':'tab-links'};
+var HASH={'tab-team':'#team','tab-tools':'#tools','tab-newsletter':'#newsletter','tab-links':'#links'};
+var BYHASH={'#tools':'tab-tools','#newsletter':'tab-newsletter','#anashim':'tab-newsletter','#links':'tab-links'};
+function anScroll(){if(location.hash==='#anashim'){var s=document.getElementById('anashim');if(s)setTimeout(function(){s.scrollIntoView({block:'start'});},50);}}
 function show(id,upd){
   tabs.forEach(function(t){var on=t.id===id;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;
     document.getElementById(t.getAttribute('aria-controls')).hidden=!on;});
@@ -284,8 +285,8 @@ tabs.forEach(function(t,i){
   });
 });
 vids.forEach(function(v){v.addEventListener('play',function(){vids.forEach(function(o){if(o!==v&&!o.paused)o.pause();});});});
-window.addEventListener('hashchange',function(){show(BYHASH[location.hash]||'tab-team',false);});
-if(BYHASH[location.hash])show(BYHASH[location.hash],false);
+window.addEventListener('hashchange',function(){show(BYHASH[location.hash]||'tab-team',false);anScroll();});
+if(BYHASH[location.hash])show(BYHASH[location.hash],false);anScroll();
 })();
 
 (function(){
