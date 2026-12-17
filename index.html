@@ -158,6 +158,13 @@ footer b{color:var(--or2)}
 .anlb .x svg{width:22px;height:22px}
 .anlb .stage{flex:1;position:relative;overflow:hidden;touch-action:none}
 .anlb .stage img{position:absolute;top:0;left:0;transform-origin:0 0;will-change:transform;max-width:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;pointer-events:none}
+
+/* --- 5 tabs: wrap on phones so labels stay readable --- */
+.tabs{flex-wrap:wrap}
+.tabs button{flex:1 1 28%}
+@media (max-width:519px){
+  .tabs button{flex:1 1 30%;font-size:12px}
+}
 </style></head><body>
 <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
 <div class="wrap">
@@ -170,6 +177,7 @@ footer b{color:var(--or2)}
 <button type="button" role="tab" id="tab-team" aria-controls="panel-team" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16 11a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-8 0a3.5 3.5 0 1 0-3.5-3.5A3.5 3.5 0 0 0 8 11zm8 2c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4zm-8 .3C5.7 13.6 1 14.8 1 17v2h5v-2c0-1.4.7-2.6 2-3.7z"/></svg><span>הצוות</span></button>
 <button type="button" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm6 4.5v7l6-3.5z"/></svg><span>כלים ניהוליים סרטונים</span></button>
 <button type="button" role="tab" id="tab-newsletter" aria-controls="panel-newsletter" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5zM8 11v2h8v-2zm0 4v2h8v-2z"/></svg><span>איגרת חודשית</span></button>
+<button type="button" role="tab" id="tab-events" aria-controls="panel-events" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h2v2h6V2h2v2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3V2zm13 8H4v10h16V10zM4 8h16V6H4v2zm3 5h3v3H7v-3zm5 0h5v2h-5v-2z"/></svg><span>כנסים ומפגשים</span></button>
 <button type="button" role="tab" id="tab-links" aria-controls="panel-links" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10.6 13.4a1 1 0 0 1 0-1.4l1.4-1.4a1 1 0 1 1 1.4 1.4L12 13.4a1 1 0 0 1-1.4 0zM7.1 17a4 4 0 0 1 0-5.7l2.1-2.1a1 1 0 0 1 1.4 1.4l-2.1 2.1a2 2 0 1 0 2.8 2.8l.7-.7a1 1 0 0 1 1.4 1.4l-.7.7A4 4 0 0 1 7.1 17zm4.3-9.2a1 1 0 0 1 0-1.4l.7-.7a4 4 0 1 1 5.7 5.7l-2.1 2.1a1 1 0 0 1-1.4-1.4l2.1-2.1a2 2 0 1 0-2.8-2.8l-.7.7a1 1 0 0 1-1.5-.1z"/></svg><span>קישורים שימושיים</span></button>
 </div>
 
@@ -252,6 +260,14 @@ footer b{color:var(--or2)}
 </section>
 </div>
 
+<div class="tabp" id="panel-events" role="tabpanel" aria-labelledby="tab-events" hidden>
+<div class="sec rv" style="animation-delay:.6s"><h2>כנסים ומפגשים</h2>
+<div class="links">
+<a href="yahatam-2026/" rel="noopener"><i>📅</i><span>יום פיתוח מנהלים · יהת"מ וסמך סמנכ"ל<small>סרטונים ותמונות מהיום</small></span></a>
+<a href="maadim-2026/" rel="noopener"><i>📅</i><span>יום עיון מא"דים · מרגישים את הדופק<small>סרטונים ותמונות מהיום</small></span></a>
+</div></div>
+</div>
+
 <div class="tabp" id="panel-links" role="tabpanel" aria-labelledby="tab-links" hidden>
 <div class="sec rv" style="animation-delay:.6s"><h2>קישורים שימושיים</h2>
 <div class="links">
@@ -270,8 +286,8 @@ footer b{color:var(--or2)}
 (function(){
 var tabs=[].slice.call(document.querySelectorAll('.tabs [role=tab]'));
 var vids=[].slice.call(document.querySelectorAll('video'));
-var HASH={'tab-team':'#team','tab-tools':'#tools','tab-newsletter':'#newsletter','tab-links':'#links'};
-var BYHASH={'#tools':'tab-tools','#newsletter':'tab-newsletter','#anashim':'tab-newsletter','#links':'tab-links'};
+var HASH={'tab-team':'#team','tab-tools':'#tools','tab-newsletter':'#newsletter','tab-events':'#events','tab-links':'#links'};
+var BYHASH={'#tools':'tab-tools','#newsletter':'tab-newsletter','#anashim':'tab-newsletter','#events':'tab-events','#links':'tab-links'};
 function anScroll(){if(location.hash==='#anashim'){var s=document.getElementById('anashim');if(s)setTimeout(function(){s.scrollIntoView({block:'start'});},50);}}
 function show(id,upd){
   tabs.forEach(function(t){var on=t.id===id;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;
