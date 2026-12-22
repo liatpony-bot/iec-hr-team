@@ -195,6 +195,33 @@ footer b{color:var(--or2)}
 .cardcta:active{transform:scale(.99)}
 .cardcta:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
 @media (max-width:380px){.cardcta{gap:10px;padding:12px}.cardcta .tx b{font-size:16px}}
+
+/* --- standalone מידעון לעובד option --- */
+html,body{overflow-x:clip}
+.tabs{border-radius:26px;padding:6px;gap:5px}
+.tabs a.tabguide{flex:1 1 46%;min-width:0;display:inline-flex;flex-direction:row;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:7px 10px;border-radius:99px;text-decoration:none;color:#fff;font-weight:800;font-size:13.5px;line-height:1.15;text-align:center;white-space:nowrap;background:linear-gradient(135deg,#0ea5e9,#0284c7);border:1px solid rgba(186,230,253,.75);box-shadow:0 6px 18px rgba(14,165,233,.35);transition:transform .2s,box-shadow .2s}
+.tabs a.tabguide svg{width:18px;height:18px;flex:none}
+.tabs a.tabguide .go{font-size:20px;line-height:1;flex:none;opacity:.9}
+.tabs a.tabguide:active{transform:scale(.98)}
+.tabs a.tabguide:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.tabs a.tabcard{flex:1 1 46%;min-width:0;font-size:13.5px;min-height:46px;padding:7px 10px;gap:6px;white-space:nowrap}
+.tabs a.tabcard svg{width:18px;height:18px}
+.tabs a.tabcard .nw{font-size:10px;padding:1px 6px}
+.tabs a.tabcard .go{font-size:20px}
+@media (max-width:440px){.tabs a.tabcard .nw{display:none}.tabs a.tabguide,.tabs a.tabcard{font-size:13px;padding:6px 8px;gap:5px}}
+@media (max-width:365px){.tabs a.tabguide,.tabs a.tabcard{font-size:12px;padding:6px 6px;gap:4px}}
+@media (min-width:520px){.tabs a.tabguide,.tabs a.tabcard{font-size:16px;min-height:50px;padding:8px 14px}}
+.guidecta{display:flex;align-items:center;gap:12px;margin-top:14px;padding:14px 14px;border-radius:22px;text-decoration:none;color:#fff;background:linear-gradient(135deg,rgba(14,165,233,.30),rgba(255,255,255,.08) 55%,rgba(56,189,248,.16));border:1.5px solid rgba(56,189,248,.75);box-shadow:0 10px 30px rgba(14,165,233,.20);backdrop-filter:blur(8px)}
+.guidecta .ic{flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,#0ea5e9,#0284c7);box-shadow:0 6px 16px rgba(14,165,233,.45)}
+.guidecta .ic svg{width:28px;height:28px;color:#fff}
+.guidecta .tx{flex:1;min-width:0}
+.guidecta .tx b{display:block;font-size:18px;font-weight:900;line-height:1.2}
+.guidecta .tx small{display:block;margin-top:3px;font-size:12.5px;line-height:1.35;color:#d7e8ff;font-weight:400}
+.guidecta .go{flex:none;font-size:30px;line-height:1;font-weight:800;color:#7dd3fc;padding:0 4px}
+.guidecta:active{transform:scale(.99)}
+.guidecta:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+@media (max-width:380px){.guidecta{gap:10px;padding:12px}.guidecta .tx b{font-size:16px}}
+.cardcta{margin-top:10px}
 </style></head><body>
 <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
 <div class="wrap">
@@ -210,9 +237,11 @@ footer b{color:var(--or2)}
 <button type="button" role="tab" id="tab-events" aria-controls="panel-events" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h2v2h6V2h2v2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3V2zm13 8H4v10h16V10zM4 8h16V6H4v2zm3 5h3v3H7v-3zm5 0h5v2h-5v-2z"/></svg><span>כנסים ומפגשים</span></button>
 <button type="button" role="tab" id="tab-tip" aria-controls="panel-tip" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 21h6v-1H9v1zm3-19a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2zm0 2a5 5 0 0 1 2.9 9.1c-.5.4-.9.9-1.2 1.4h-3.4c-.3-.5-.7-1-1.2-1.4A5 5 0 0 1 12 4z"/></svg><span>הטיפ השבועי למנהל</span></button>
 <button type="button" role="tab" id="tab-links" aria-controls="panel-links" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10.6 13.4a1 1 0 0 1 0-1.4l1.4-1.4a1 1 0 1 1 1.4 1.4L12 13.4a1 1 0 0 1-1.4 0zM7.1 17a4 4 0 0 1 0-5.7l2.1-2.1a1 1 0 0 1 1.4 1.4l-2.1 2.1a2 2 0 1 0 2.8 2.8l.7-.7a1 1 0 0 1 1.4 1.4l-.7.7A4 4 0 0 1 7.1 17zm4.3-9.2a1 1 0 0 1 0-1.4l.7-.7a4 4 0 1 1 5.7 5.7l-2.1 2.1a1 1 0 0 1-1.4-1.4l2.1-2.1a2 2 0 1 0-2.8-2.8l-.7.7a1 1 0 0 1-1.5-.1z"/></svg><span>קישורים שימושיים</span></button>
+<a class="tabguide" href="https://learning.iec.co.il/newemp/index.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19 2H8a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h11a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1zm-1 17H8a1 1 0 0 1 0-2h10v2zm0-4H8a3 3 0 0 0-1 .17V5a1 1 0 0 1 1-1h10v11zM10 7h6v1.8h-6zm0 3.2h6V12h-6z"/></svg><span>מידעון לעובד</span><span class="go" aria-hidden="true">‹</span></a>
 <a class="tabcard" href="card.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm5 3.2a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6zM4.2 16h7.6c0-2-1.9-3-3.8-3s-3.8 1-3.8 3zM14 9h6v1.6h-6zm0 3.2h6v1.6h-6zm0 3.2h4V17h-4z"/></svg><span>כרטיס ביקור אישי</span><span class="nw">חדש</span><span class="go" aria-hidden="true">‹</span></a>
 </div>
 
+<a class="guidecta rv" href="https://learning.iec.co.il/newemp/index.html" target="_blank" rel="noopener" style="animation-delay:.11s"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19 2H8a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h11a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1zm-1 17H8a1 1 0 0 1 0-2h10v2zm0-4H8a3 3 0 0 0-1 .17V5a1 1 0 0 1 1-1h10v11zM10 7h6v1.8h-6zm0 3.2h6V12h-6z"/></svg></span><span class="tx"><b>מידעון לעובד</b><small>זכויות, הטבות, נופש ON, ביטוחים וכל מה שחשוב לדעת בחברת החשמל</small></span><span class="go" aria-hidden="true">‹</span></a>
 <a class="cardcta rv" href="card.html" style="animation-delay:.12s"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm5 3.2a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6zM4.2 16h7.6c0-2-1.9-3-3.8-3s-3.8 1-3.8 3zM14 9h6v1.6h-6zm0 3.2h6v1.6h-6zm0 3.2h4V17h-4z"/></svg></span><span class="tx"><b>הכנת כרטיס ביקור אישי</b><small>צרו כרטיס ביקור דיגיטלי עם תמונת פרופיל וברקוד לשמירה באנשי הקשר</small></span><span class="go" aria-hidden="true">‹</span></a>
 
 <div class="tabp" id="panel-team" role="tabpanel" aria-labelledby="tab-team">
@@ -316,7 +345,6 @@ footer b{color:var(--or2)}
 <div class="sec rv" style="animation-delay:.6s"><h2>קישורים שימושיים</h2>
 <div class="links">
 <a href="https://www.facebook.com/share/g/1F9JGiDFDW/" rel="noopener"><i>👥</i><span>קבוצת הפייסבוק של החטיבה<small>הצטרפו לקהילה שלנו</small></span></a>
-<a href="https://learning.iec.co.il/newemp/index.html" rel="noopener"><i>📘</i><span>מידעון לעובד חדש<small>כל מה שצריך לדעת בתחילת הדרך</small></span></a>
 <a href="https://drive.google.com/file/d/1bQvvbJp_4TJ8EatXumSUdk2m25Z-OpPU/view" rel="noopener"><i>🎬</i><span>סרטון החטיבה<small>חטיבת ייצור ואנרגיה בקצרה</small></span></a>
 </div></div>
 </div>
