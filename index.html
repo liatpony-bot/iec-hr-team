@@ -176,6 +176,25 @@ footer b{color:var(--or2)}
 /* --- הטיפ השבועי למנהל (vertical 9:16) --- */
 .tipcard .tipwrap{padding:2px 12px 14px}
 .tipcard video{display:block;width:100%;max-width:340px;aspect-ratio:9/16;height:auto;margin:0 auto;border-radius:16px;background:#000;object-fit:contain}
+
+/* --- personal business card option --- */
+.tabs a.tabcard{flex:1 1 100%;display:inline-flex;flex-direction:row;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 12px;border-radius:99px;text-decoration:none;color:#fff;font-weight:800;font-size:15px;line-height:1.15;text-align:center;background:linear-gradient(135deg,rgba(247,148,29,.95),rgba(255,122,0,.95));border:1px solid rgba(255,196,120,.8);box-shadow:0 6px 18px rgba(247,148,29,.35);transition:transform .2s,box-shadow .2s}
+.tabs a.tabcard svg{width:20px;height:20px;flex:none}
+.tabs a.tabcard .nw{font-size:11px;font-weight:800;background:#fff;color:#b4530a;border-radius:99px;padding:1px 8px;flex:none}
+.tabs a.tabcard .go{font-size:22px;line-height:1;flex:none;opacity:.9}
+.tabs a.tabcard:active{transform:scale(.98)}
+.tabs a.tabcard:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+@media (min-width:520px){.tabs a.tabcard{font-size:17px;min-height:50px}}
+.cardcta{display:flex;align-items:center;gap:12px;margin-top:16px;padding:14px 14px;border-radius:22px;text-decoration:none;color:#fff;background:linear-gradient(135deg,rgba(247,148,29,.28),rgba(255,255,255,.08) 55%,rgba(56,189,248,.18));border:1.5px solid rgba(247,148,29,.75);box-shadow:0 10px 30px rgba(247,148,29,.22);backdrop-filter:blur(8px)}
+.cardcta .ic{flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--or),#ff7a00);box-shadow:0 6px 16px rgba(247,148,29,.45)}
+.cardcta .ic svg{width:30px;height:30px;color:#fff}
+.cardcta .tx{flex:1;min-width:0}
+.cardcta .tx b{display:block;font-size:18px;font-weight:900;line-height:1.2}
+.cardcta .tx small{display:block;margin-top:3px;font-size:12.5px;line-height:1.35;color:#d7e8ff;font-weight:400}
+.cardcta .go{flex:none;font-size:30px;line-height:1;font-weight:800;color:var(--or2);padding:0 4px}
+.cardcta:active{transform:scale(.99)}
+.cardcta:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+@media (max-width:380px){.cardcta{gap:10px;padding:12px}.cardcta .tx b{font-size:16px}}
 </style></head><body>
 <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
 <div class="wrap">
@@ -191,7 +210,10 @@ footer b{color:var(--or2)}
 <button type="button" role="tab" id="tab-events" aria-controls="panel-events" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h2v2h6V2h2v2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3V2zm13 8H4v10h16V10zM4 8h16V6H4v2zm3 5h3v3H7v-3zm5 0h5v2h-5v-2z"/></svg><span>כנסים ומפגשים</span></button>
 <button type="button" role="tab" id="tab-tip" aria-controls="panel-tip" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 21h6v-1H9v1zm3-19a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2zm0 2a5 5 0 0 1 2.9 9.1c-.5.4-.9.9-1.2 1.4h-3.4c-.3-.5-.7-1-1.2-1.4A5 5 0 0 1 12 4z"/></svg><span>הטיפ השבועי למנהל</span></button>
 <button type="button" role="tab" id="tab-links" aria-controls="panel-links" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10.6 13.4a1 1 0 0 1 0-1.4l1.4-1.4a1 1 0 1 1 1.4 1.4L12 13.4a1 1 0 0 1-1.4 0zM7.1 17a4 4 0 0 1 0-5.7l2.1-2.1a1 1 0 0 1 1.4 1.4l-2.1 2.1a2 2 0 1 0 2.8 2.8l.7-.7a1 1 0 0 1 1.4 1.4l-.7.7A4 4 0 0 1 7.1 17zm4.3-9.2a1 1 0 0 1 0-1.4l.7-.7a4 4 0 1 1 5.7 5.7l-2.1 2.1a1 1 0 0 1-1.4-1.4l2.1-2.1a2 2 0 1 0-2.8-2.8l-.7.7a1 1 0 0 1-1.5-.1z"/></svg><span>קישורים שימושיים</span></button>
+<a class="tabcard" href="card.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm5 3.2a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6zM4.2 16h7.6c0-2-1.9-3-3.8-3s-3.8 1-3.8 3zM14 9h6v1.6h-6zm0 3.2h6v1.6h-6zm0 3.2h4V17h-4z"/></svg><span>כרטיס ביקור אישי</span><span class="nw">חדש</span><span class="go" aria-hidden="true">‹</span></a>
 </div>
+
+<a class="cardcta rv" href="card.html" style="animation-delay:.12s"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm5 3.2a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6zM4.2 16h7.6c0-2-1.9-3-3.8-3s-3.8 1-3.8 3zM14 9h6v1.6h-6zm0 3.2h6v1.6h-6zm0 3.2h4V17h-4z"/></svg></span><span class="tx"><b>הכנת כרטיס ביקור אישי</b><small>צרו כרטיס ביקור דיגיטלי עם תמונת פרופיל וברקוד לשמירה באנשי הקשר</small></span><span class="go" aria-hidden="true">‹</span></a>
 
 <div class="tabp" id="panel-team" role="tabpanel" aria-labelledby="tab-team">
 <div class="sec rv" style="animation-delay:.15s"><h2>הנהלת הצוות</h2>
