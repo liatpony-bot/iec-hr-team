@@ -3,6 +3,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0a2a63">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="משא״ב ייצור">
 <title>צוות משאבי אנוש חטיבת ייצור ואנרגיה – לשירותכם</title>
 <meta property="og:title" content="צוות משאבי אנוש חטיבת ייצור ואנרגיה – לשירותכם">
 <style>
@@ -387,4 +394,5 @@ stage.addEventListener('wheel',function(e){e.preventDefault();var p=rel(e);zoomA
 window.addEventListener('resize',function(){if(!lb.hidden)fitView();});
 })();
 </script>
+<script>if ('serviceWorker' in navigator) { window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {})); }</script>
 </body></html>

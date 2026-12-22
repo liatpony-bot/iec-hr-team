@@ -1,0 +1,18 @@
+{
+  "id": "/iec-hr-team/",
+  "name": "צוות משאבי אנוש – חטיבת ייצור ואנרגיה",
+  "short_name": "משא״ב ייצור",
+  "description": "כרטיס הביקור הדיגיטלי של צוות משאבי אנוש, חטיבת ייצור ואנרגיה – חברת החשמל לישראל",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/iec-hr-team/",
+  "scope": "/iec-hr-team/",
+  "display": "standalone",
+  "background_color": "#0a2a63",
+  "theme_color": "#0a2a63",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
