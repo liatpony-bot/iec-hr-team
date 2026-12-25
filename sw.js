@@ -1,5 +1,5 @@
 /* Service worker – כרטיס הביקור הדיגיטלי של צוות משאבי אנוש, חטיבת ייצור ואנרגיה */
-const CACHE = 'iec-hr-team-v1';
+const CACHE = 'iec-hr-team-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
