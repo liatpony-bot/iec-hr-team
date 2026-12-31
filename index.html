@@ -227,10 +227,16 @@ header img{height:132px;width:auto;max-width:100%;object-fit:contain}
 .hero h1 span.l{display:block;font-size:48px;margin-top:2px;background:none;-webkit-background-clip:border-box;background-clip:border-box;-webkit-text-fill-color:#ffcb5c;color:#ffcb5c;animation:none}
 .hero-dept{display:inline-block;margin-top:12px;padding:5px 16px;border-radius:99px;border:1px solid rgba(247,148,29,.55);background:rgba(247,148,29,.13);color:#ffd58a;font-size:15px;font-weight:700;line-height:1.4}
 @media(min-width:640px){.hero h1{font-size:52px}.hero h1 span.l{font-size:56px}.hero-dept{font-size:17px}}
+header{margin:0 -12px;background:transparent;box-shadow:none;border-radius:0;padding:max(26px,calc(env(safe-area-inset-top) + 14px)) 20px 6px;overflow:visible}
+header::before{content:"";position:absolute;left:50%;top:-40px;width:420px;height:300px;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 35%,rgba(255,214,140,.42) 0%,rgba(247,148,29,.20) 32%,rgba(91,170,255,.10) 55%,rgba(10,42,99,0) 72%);pointer-events:none;z-index:-1;animation:spot 6s ease-in-out infinite}
+@keyframes spot{50%{opacity:.75;transform:translateX(-50%) scale(1.06)}}
+header::after{inset:auto 32% -2px 32%;height:3px}
+header img{height:92px;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 6px 18px rgba(247,148,29,.35))}
+.hero{padding-top:18px}
 </style></head><body>
 <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
 <div class="wrap">
-<header><img src="assets/iec_logo_official_2026.png" alt="חברת החשמל לישראל"></header>
+<header><img src="assets/iec_logo_official_2026_darkbg.png" alt="חברת החשמל לישראל"></header>
 <div class="hero rv">
 <h1>משאבי אנוש<br><span class="l">בכף היד</span></h1>
 <div class="hero-dept">משאבי אנוש · חטיבת ייצור ואנרגיה</div>
