@@ -769,17 +769,11 @@ function drawPerson(x, W, areaH){
 }
 
 function drawLogoBadge(x, cx, cy, w){
-  const lg = PP.logo;
+  const lg = PP.logoDark;
   if(!lg || !lg.complete || !lg.naturalWidth) return 0;
   const h = w * lg.naturalHeight / lg.naturalWidth;
-  const pad = w*0.06;
-  x.save();
-  x.fillStyle = '#ffffff';
-  roundRect(x, cx - w/2 - pad, cy - h/2 - pad, w + pad*2, h + pad*2, w*0.08);
-  x.fill();
   x.drawImage(lg, cx - w/2, cy - h/2, w, h);
-  x.restore();
-  return h + pad*2;
+  return h;
 }
 
 function roundRect(x, X, Y, w, h, r){
